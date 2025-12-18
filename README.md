@@ -1,4 +1,4 @@
-# ECPY_Proyecto_BikeParking_G2
+# POO_Proyecto_BikeParking_POO&BD_G2
 Proyecto Bike Parking G2
 Este proyecto se trata de la gestion de un parking de bicicletas,tiene varias funciones que van desde dar el alta el usuario con su bicicleta, hasta poder eliminar tanto el usuario como la bicileta incluso saber cuantas bicis tenemos dentro del parking y de quien son. A traves del menu podremos meter una bici ya registrada o sacarla de dicho parking poniendo su codigo de bici y el DNI del dueño de dicha bici.
 
